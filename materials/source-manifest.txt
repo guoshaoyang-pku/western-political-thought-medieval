@@ -1,0 +1,12 @@
+Western Political Thought (Medieval) source archive
+
+Included:
+- 原始课件合订本.pdf
+
+Not included as separate visible files:
+- Individual PPTX files
+- OCR/ASR intermediate files
+- Debug pages and generation scripts
+- Audio files
+
+The public HTML notes are the primary artifact. This archive exists only for source-order reference.
