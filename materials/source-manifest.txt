@@ -1,7 +1,7 @@
 Western Political Thought (Medieval) source archive
 
 Included:
-- 原始课件合订本.pdf
+- original-lecture-handout.pdf
 
 Not included as separate visible files:
 - Individual PPTX files
